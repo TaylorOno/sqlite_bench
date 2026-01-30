@@ -1,0 +1,12 @@
+version: "2"
+sql:
+  - schema: "data/migrations"
+    queries: "data/queries"
+    engine: "sqlite"
+    gen:
+      go:
+        out: "sql"
+        emit_prepared_queries: true
+        emit_empty_slices: true
+
+
